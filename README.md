@@ -1,0 +1,1 @@
+# auto_translate_manga_mobile
